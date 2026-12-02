@@ -15,6 +15,4 @@ erro.c:3:30: error: invalid operands to binary - (have ‘int’ and ‘char *�
 O erro ocorre porque a operação de subtração não pode ser feita com os tipos int e char *.
 
 
-3. 
-
 
