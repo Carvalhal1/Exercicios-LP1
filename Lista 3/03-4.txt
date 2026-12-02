@@ -1,0 +1,6 @@
+Uma linguagem tem tipagem estática quando o tipo de uma variável é determinada durante a compilação, requerindo que o programador declare o tipo da variável. Tipagem dinâmica é quando a linguagem interpreta o tipo de uma variável durante a execução do código, sem que seja necessário especificar seu tipo.
+
+Tipagem estática: C, C++, Java, 
+Tipagem dinâmica: Python, PHP, JavaScript
+
+Linguagens com tipagem estática costumam ser mais rápidas pois grande parte das verificações e interpretações da linguagem ocorrem durante a compilação e não durante a execução do programa. Por exemplo, se uma operação for feita entre duas variáveis incompatíveis, como uma soma entre um int e um ponteiro, uma linguagem com tipagem estática simplesmente não compilaria, pois a verificação de erros ocorre durante a compilação. Uma linguagem com tipagem dinâmica, entretanto, teria que realizar essas verificações durante a execução do código, executando mais lentamente e possívelmente causando erros.
